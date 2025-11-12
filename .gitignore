@@ -1,0 +1,19 @@
+# Ignore all data folders
+/data/processed/
+/data/raw/
+/outputs/
+
+# Ignore Python cache & env files
+__pycache__/
+*.pyc
+.env
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore IDE folders
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db

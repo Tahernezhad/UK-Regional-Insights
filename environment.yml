@@ -1,0 +1,44 @@
+name: geoml
+channels:
+  - conda-forge  # Use conda-forge as the primary channel
+  - nodefaults   # Prevents channel conflicts with the base channel
+
+dependencies:
+  # --- Core ---
+  - python=3.11
+  - pandas
+  - numpy
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+
+  # --- Geospatial Stack ---
+  - geopandas    # Pulls in gdal, shapely, fiona, pyproj
+  - pysal        # Pulls in libpysal, esda, mapclassify
+  - rasterio
+  - contextily
+  - rtree        # For spatial indexing
+
+  # --- Visualization ---
+  - matplotlib-base
+  - seaborn
+  - plotly=5.17.0
+  - kaleido=0.2.1
+  - altair
+  - folium
+  - branca
+  - ipyleaflet
+  - leafmap
+  - keplergl
+  - pydeck
+
+  # --- ML & Stats ---
+  - scikit-learn
+  - statsmodels
+  - xgboost
+
+  # --- Utilities ---
+  - openpyxl     # For reading Excel files
+  - requests     # For data pipeline
+  - tqdm         # For progress bars
+  - streamlit    # For the web app
